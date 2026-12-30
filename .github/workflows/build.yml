@@ -8,7 +8,7 @@ jobs:
       - name: Zip entpacken
         run: for f in autocrystal*.zip; do if [ -f "$f" ]; then unzip -o "$f" -x '.github/*'; fi; done
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 21 }
+        with: { distribution: temurin, java-version: 25 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: 9.9.4 }
       - run: gradle build
